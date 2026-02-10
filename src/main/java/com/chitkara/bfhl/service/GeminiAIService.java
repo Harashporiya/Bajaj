@@ -18,7 +18,7 @@ public class GeminiAIService {
     @Value("${gemini.api.key}")
     private String apiKey;
 
-    @Value("${gemini.api.url:https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent}")
+    @Value("${gemini.api.url:https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:${gemini.api.key}}")
     private String apiUrl;
 
     private final RestTemplate restTemplate = new RestTemplate();
